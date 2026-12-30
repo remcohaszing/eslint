@@ -28,6 +28,9 @@
     "prepack": "tsc -b",
     "test": "node --test"
   },
+  "allowScripts": {
+    "unrs-resolver": false
+  },
   "dependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.0.0",
     "@eslint/markdown": "^8.0.0",
